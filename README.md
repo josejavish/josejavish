@@ -1,4 +1,4 @@
-# Jose Javish
+# José Javier Sánchez Hidalgo
 
 Researching and building infrastructure for Autonomous AI Agents, ensuring mathematical structural integrity (Zero-Trust Supply Chain) at scale. 
 
