@@ -1,10 +1,10 @@
 # José Javier Sánchez Hidalgo
 
-Researching and building infrastructure for Autonomous AI Agents, ensuring mathematical structural integrity (Zero-Trust Supply Chain) at scale. 
+Building infrastructure for Autonomous AI Agents and enforcing zero-trust supply chain security at scale.
 
-Currently developing **Sovereign Fabric** (in stealth), a Formal Context OS that prevents technical debt generation in LLM-driven environments.
+Currently researching formal context constraints and deterministic resolution algorithms for agentic workflows (in stealth).
 
 ### Contact
-I'm open to discussing AI orchestration, security architectures, or potential synergies with Tier-1 labs.
+Open to discussing AI orchestration, security architecture, and distributed systems.
 - 📧 Email: josejavish@gmail.com
 - 💼 LinkedIn: [jjsh](https://www.linkedin.com/in/jjsh/)
