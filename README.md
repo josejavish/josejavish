@@ -1,6 +1,6 @@
 # José Javier Sánchez Hidalgo
 
-**Enterprise Infrastructure Architect & Systems Researcher**  
+**Chief Technology Architect & Systems Researcher**  
 *Specializing in Hybrid/Multicloud Architecture, Low-Latency Systems, and Deterministic Security Boundaries for Autonomous AI Agents.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jjsh/)
